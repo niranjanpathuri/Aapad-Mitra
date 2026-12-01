@@ -1,16 +1,18 @@
-/* Safety Tips Section */
+body{
+    margin:0;
+    font-family: "Roboto";
+}
 .safety-section {
     padding: 35px 0;
     background-color: #0b315d;
 }
 
 .safety-container {
-    width: 90%;
+    width: 82%;
     max-width: 1300px;
     margin: auto;
 }
 
-/* Section Heading */
 .safety-heading {
     margin-bottom: 25px;
     text-align: center;
@@ -35,15 +37,13 @@
     line-height: 1.5;
 }
 
-/* Safety Cards Layout */
 .safety-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    gap: 20px;
+    gap: 15px;
     align-items: stretch;
 }
 
-/* Individual Card */
 .safety-card {
     display: flex;
     flex-direction: column;
@@ -54,21 +54,21 @@
     box-shadow: 0 4px 12px #061f3b;
 }
 
-/* Card Images */
 .safety-card > img {
     width: 100%;
-    height: 145px;
+    height: 135px;
     border-radius: 9px;
 }
 
-/* Disaster Names */
 .safety-card h3 {
-    margin: 10px 0;
-    padding: 9px 5px;
-    border-radius: 20px;
+    
+    width: 90%;
+    margin: 7px auto 7px auto;
+    padding: 8px 5px;
+    border-radius: 15px;
     color: #ffffff;
     text-align: center;
-    font-size: 17px;
+    font-size: 14px;
 }
 
 .orange-label {
@@ -79,11 +79,13 @@
     background-color: #1765a8;
 }
 
-/* Do's and Don'ts */
 .tip-group {
     margin: 4px 0 7px;
-    padding: 9px;
+    padding: 8px;
     border-radius: 8px;
+    height: 165px;
+    box-sizing: border-box;
+    flex-shrink: 0;
 }
 
 .do-group {
@@ -113,23 +115,23 @@
 }
 
 .safety-card li {
-    margin-bottom: 7px;
+    margin-bottom: 5px;
     color: #203d60;
     font-size: 12px;
-    line-height: 1.5;
+    line-height: 1.4;
     font-weight: 500;
 }
 
-/* Learn More Link */
 .safety-card > a {
     display: block;
-    margin-top: auto;
-    padding: 9px 15px;
-    border-radius: 20px;
+    width: 110px;
+    margin: auto auto 2px;
+    padding: 8px 8px;
+    border-radius: 15px;
     color: #ffffff;
     background-color: #0b315d;
     text-align: center;
-    font-size: 13px;
+    font-size: 11px;
     font-weight: 700;
     text-decoration: none;
 }
@@ -138,8 +140,11 @@
     background-color: #f36b21;
 }
 
-/* Tablet */
 @media screen and (max-width: 991px) {
+    .safety-container {
+        width: 90%;
+    }
+
     .safety-grid {
         grid-template-columns: repeat(2, 1fr);
     }
@@ -149,8 +154,7 @@
     }
 }
 
-/* Mobile */
-@media screen and (max-width: 575px) {
+@media screen and (max-width: 600px) {
     .safety-container {
         width: 94%;
     }
@@ -174,5 +178,110 @@
 
     .safety-card li {
         font-size: 14px;
+    }
+    .tip-group {
+    height: auto;
+    min-height: 150px;
+    }
+}
+/* OUR ACTIVITY SECTION */
+
+#activity {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+#activity .section-heading {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+#activity .section-heading .eyebrow {
+    color: #ff6500;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    margin-bottom: 8px;
+}
+
+#activity .section-heading h2 {
+    color: #092f5e;
+    font-size: 30px;
+    margin: 0 0 10px;
+}
+
+#activity .section-heading p:last-child {
+    color: #4b6380;
+    font-size: 15px;
+    margin: 0;
+}
+
+/* ACTIVITY CARDS */
+
+.activity-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-left:80px;
+    margin-right:80px;
+}
+
+.activity-card {
+    overflow: hidden;
+    border-radius: 12px;
+    background-color: #092f5e;
+    box-shadow: 0 3px 10px rgba(9, 47, 94, 0.15);
+}
+
+.activity-card img {
+    width: 100%;
+    height: 180px;
+}
+
+.activity-card h3 {
+    margin: 0;
+    padding: 14px 8px;
+    color: white;
+    text-align: center;
+    font-size: 15px;
+}
+
+/* TABLET VIEW */
+
+@media (max-width: 1050px) {
+    .activity-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBILE VIEW */
+
+@media (max-width: 650px) {
+    #activity .section-heading h2 {
+        font-size: 25px;
+    }
+
+    .activity-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .activity-card img {
+        height: 130px;
+    }
+
+    .activity-card h3 {
+        font-size: 13px;
+        padding: 10px 5px;
+    }
+}
+
+@media (max-width: 370px) {
+    .activity-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .activity-card img {
+        height: 180px;
     }
 }
