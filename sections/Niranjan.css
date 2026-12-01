@@ -1,0 +1,178 @@
+/* Safety Tips Section */
+.safety-section {
+    padding: 35px 0;
+    background-color: #0b315d;
+}
+
+.safety-container {
+    width: 90%;
+    max-width: 1300px;
+    margin: auto;
+}
+
+/* Section Heading */
+.safety-heading {
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.safety-eyebrow {
+    margin-bottom: 8px;
+    color: #f36b21;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.safety-heading h2 {
+    margin-bottom: 10px;
+    color: #ffffff;
+    font-size: 32px;
+}
+
+.safety-heading > p:last-child {
+    color: #ffffff;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Safety Cards Layout */
+.safety-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    align-items: stretch;
+}
+
+/* Individual Card */
+.safety-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 12px;
+    border-radius: 13px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px #061f3b;
+}
+
+/* Card Images */
+.safety-card > img {
+    width: 100%;
+    height: 145px;
+    border-radius: 9px;
+}
+
+/* Disaster Names */
+.safety-card h3 {
+    margin: 10px 0;
+    padding: 9px 5px;
+    border-radius: 20px;
+    color: #ffffff;
+    text-align: center;
+    font-size: 17px;
+}
+
+.orange-label {
+    background-color: #f36b21;
+}
+
+.blue-label {
+    background-color: #1765a8;
+}
+
+/* Do's and Don'ts */
+.tip-group {
+    margin: 4px 0 7px;
+    padding: 9px;
+    border-radius: 8px;
+}
+
+.do-group {
+    background-color: #eef8f0;
+}
+
+.dont-group {
+    background-color: #fff1ed;
+}
+
+.tip-group h4 {
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.do-group h4 {
+    color: #18743b;
+}
+
+.dont-group h4 {
+    color: #c43b25;
+}
+
+.tip-group ul {
+    margin: 0;
+    padding-left: 17px;
+}
+
+.safety-card li {
+    margin-bottom: 7px;
+    color: #203d60;
+    font-size: 12px;
+    line-height: 1.5;
+    font-weight: 500;
+}
+
+/* Learn More Link */
+.safety-card > a {
+    display: block;
+    margin-top: auto;
+    padding: 9px 15px;
+    border-radius: 20px;
+    color: #ffffff;
+    background-color: #0b315d;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.safety-card > a:hover {
+    background-color: #f36b21;
+}
+
+/* Tablet */
+@media screen and (max-width: 991px) {
+    .safety-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .safety-card li {
+        font-size: 13px;
+    }
+}
+
+/* Mobile */
+@media screen and (max-width: 575px) {
+    .safety-container {
+        width: 94%;
+    }
+
+    .safety-heading h2 {
+        font-size: 26px;
+    }
+
+    .safety-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .safety-card {
+        padding: 13px;
+    }
+
+    .safety-card > img {
+        height: 180px;
+    }
+
+    .safety-card li {
+        font-size: 14px;
+    }
+}
