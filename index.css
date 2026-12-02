@@ -89,6 +89,7 @@ header {
      color:#f36b21;
      margin-top:10px;
      margin-bottom: 10px;
+     font-weight: bold;
 }
 .hero_span{
     color:#f36b21;
@@ -124,7 +125,7 @@ header {
     display:inline-flex;
     align-items:center;
     justify-content: center;
-    gap: 8px;
+    gap: 15px;
     background-color: #f36b21;
     color: #ffffff;
     padding: 14px 22px;
