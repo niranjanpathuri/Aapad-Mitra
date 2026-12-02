@@ -2,6 +2,9 @@ body{
     margin:0;
     font-family: "Roboto";
 }
+html {
+  scroll-behavior: smooth;
+}
 .safety-section {
     padding: 35px 0;
     background-color: #0b315d;
@@ -178,7 +181,7 @@ body{
     }
 }
 
-@media screen and (max-width: 600px) {
+@media screen and (max-width: 650px) {
     .safety-container {
         width: 94%;
     }
@@ -323,7 +326,7 @@ body{
     }
 }
 
-@media (max-width: 530px) {
+@media (max-width: 560px) {
     .activity-grid {
         grid-template-columns: 1fr;
     }
@@ -455,7 +458,7 @@ body{
 @media (max-width: 995px) {
 
     .preparedness-section .container {
-        width: 90%;
+        width: 80%;
     }
 
     .preparedness-grid {
@@ -692,7 +695,7 @@ body{
 
 @media (max-width: 650px) {
     .helplines-section {
-        padding: 35px 0;
+        padding: 35px 60px;
     }
 
     .helplines-section .section-heading {
