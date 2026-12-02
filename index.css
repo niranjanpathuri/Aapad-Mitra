@@ -1742,3 +1742,15 @@ html {
         text-align: center;
     }
 }
+
+
+
+@media screen and (max-width: 768px) {
+    .navbar li {
+        display: none;
+    }
+}
+
+
+/* --------------------------------------------------- */
+
