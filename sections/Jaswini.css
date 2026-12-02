@@ -1,0 +1,111 @@
+*{
+    box-sizing: border-box;
+    margin:0;
+    font-family: "Roboto";
+    color:#17395f;
+    /* background-color: #ffffff; */
+}
+.logo1{
+    width:100px;
+    height:80px;
+}
+.nav_container{
+    display:flex;
+    width: 100%;
+    height: 100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    /* position:fixed; */
+}
+.navbar{
+    list-style-type: none;
+    display:flex;
+    gap:25px;
+    margin:15px;
+    align-items: center;
+    justify-content: flex-end;
+    font-family: "Roboto";
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+.navbar a{
+    text-decoration: none;
+    color:#17395f;
+}
+.navbar a:hover{
+    background-color: #f36b21;
+    border-radius: 10px;
+    color:#ffffff;
+    width:180px;
+    height:30px;
+    border-width: 0px;
+}
+.hero_section{
+    width:100%;
+    height:100%;
+    background-color: #d5e2f1;
+    padding:30px;
+    display:flex;
+    justify-content: space-between;
+    gap:25px;
+    font-family:"Roboto";
+    padding:20px;
+}
+.heading{
+    font-size: 50px;
+}
+.hero_p{
+     color:#f36b21;
+     margin-top:10px;
+     margin-bottom: 10px;
+}
+.hero_span{
+    color:#f36b21;
+    margin-bottom: 10px;
+}
+.hero_p1{
+    font-weight: bold;
+    font-size:25px;
+    margin-bottom: 10px;
+}
+.hero_p2{
+    margin-bottom: 10px;
+}
+.hero_img{
+    width:650px;
+    height:300px;   
+}
+/* .hero_img_div{
+   height:450px;
+} */
+.matter{
+    display:flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap:10px;
+}
+.ExploreSafetyTips_button{
+    background-color: #f36b21;
+    border-width:0px;
+    width:160px;
+    height:30px;
+    border-radius:15px;
+    color: #ffffff;
+    font-weight: bold;
+    text-align: center;
+}
+.TypesOfDisasters{
+    background-color: #ffffff;
+    border-width:2px;
+    border-color: #17395f;
+    width:160px;
+    height:30px;
+    border-style:solid;
+    border-radius:15px;
+    color: #17395f;
+    font-weight: bold;
+    text-align: center;
+}
