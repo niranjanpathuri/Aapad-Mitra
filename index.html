@@ -1,9 +1,511 @@
 <!DOCTYPE html>
-<html>
-    <head>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css"/>
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="nav_container">
+                <a>
+                    <img class="logo1" src="https://res.cloudinary.com/fbbal7zm/image/upload/v1796106533/Aapad_Mitra_Disaster_Support_Logo.png"/>
+                </a>
+                <nav>
+                   <ul class="navbar">
+                       <li><a href="#">Home</a></li>
+                       <li><a href="#">About</a></li>
+                       <li><a href="#">Disasters</a></li>
+                       <li><a href="#">Videos</a></li>
+                       <li><a href="#">Saftey Tips</a></li>
+                       <li><a href="#">Our Activity</a></li>
+                       <li><a href=""#>preparedness</a></li>
+                       <li><a href="#">Emergency Kit</a></li>
+                       <li><a href="#">Helpline Kit
+                        
+                       </a></li>
+                       <li><a href="#">Contact</a></li>
+                   </ul>
+                </nav>   
+        </div>
+    </header>
+    <section class="hero_section">
+        <div class="matter">
+            <p class="hero_p">BE PREPARED . STAY SAFE . SAVE LIVES</p>
+            <h1 class="heading">Aapad <span class="hero_span">Mitra</span></h1>
+            <p class="hero_p1">Together for a safer and More Resilient India</p>
+            <p class="hero_p2">Disaster can strike anytime.Be aware be prepared and know how to respond.</p>
+            <div>
+                <a href="#" class="ExploreSafetyTips_button">Explore Safety Tips <i id="icon" class="fa-solid fa-arrow-right"></i></a>
+                <a href="#" class="TypesOfDisasters">Types of Disasters</a>
+            </div>   
+        </div>
+            <div class="hero_img_div">
+                <img class="hero_img" src="https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e4bb/live/7a07aea0-3f76-11f0-a6ce-4370c7538a59.jpg"/>
+            </div>
+    </section>    
+    <section class="about_section" id="about">
+        <div class="about_image">
+            <img src="https://res.cloudinary.com/fbbal7zm/image/upload/v1796135167/photo-1593113598332-cd288d649433.avif"
+                alt="Volunteers helping during disaster relief">
+        </div>
+        <div class="about_content">
+            <p class="section-tag">WHO WE ARE</p>
+            <h2>About Us</h2>
+            <div class="orange-line"></div>
+            <p class="about_description">Aapad Mitra is an initiative to spread awareness about disaster management and emergency preparedness.Our goal is to build a safer, stronger and more
+                resilient community through knowledge, readiness
+                and cooperation.</p>
+            <a href="#about" class="know-more">
+                Know More <i id="icon2" class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+        <div class="about-highlights">
+            <div class="highlight">
+                <div class="highlight-icon">
+                    <i class="fa-solid fa-check"></i>
+                </div>
+                <h3>Be Prepared</h3>
+            </div>
+            <div class="highlight">
+                <div class="highlight-icon">
+                    <i class="fa-solid fa-plus"></i>
+                </div>
+                <h3>Stay Safe</h3>
+            </div>
+            <div class="highlight">
+                <div class="highlight-icon">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+                <h3>Save Lives</h3>
+            </div>
+        </div>
+    </section>
+     <main class="disastertypes">
+            <h4>KNOW THE RISKS</h4>
+            <h1>Types of Disasters</h1>
+            <p class="para">Understand different hazards and learn how to stay prepared.</p>
+            <div class="disaster-cards">
+                <div class="d-card">
+                    <img class="img" src="https://res.cloudinary.com/qspderkw/image/upload/f_auto,q_auto/Earthquake" />
+                    <p class="p">Earthquake</p>
+                </div>
+                <div class="d-card">
+                    <img class="img" src="https://res.cloudinary.com/qspderkw/image/upload/f_auto,q_auto/cyclone">
+                    <p class="p">Cyclone</p>
+                </div>
+                <div class="d-card">
+                    <img class="img" src="https://res.cloudinary.com/qspderkw/image/upload/f_auto,q_auto/floods">
+                    <p class="p">Floods</p>
+                </div>
+                <div class="d-card">
+                    <img class="img" src="https://res.cloudinary.com/qspderkw/image/upload/f_auto,q_auto/forest_fire">
+                    <p class="p">Forest Fire</p>
+                </div>
+                <div class="d-card">
+                    <img class="img" src="https://res.cloudinary.com/qspderkw/image/upload/f_auto,q_auto/landslide">
+                    <p class="p">Landslide</p>
+                </div>
+                <div class="d-card">
+                    <img class="img" src="https://res.cloudinary.com/qspderkw/image/upload/f_auto,q_auto/heatwave">
+                    <p class="p">Summer (Heat Wave)</p>
+                </div>
+            </div>
+        </main>
 
-    </head>
-    <body>
-        <h1>Aapad Mitra</h1>
-    </body>
+        <main class="videos">
+            <h4>LEARN AND BE READY</h4>
+            <h1>Disaster Awareness Videos</h1>
+            <p class="para">Watch awareness videos and learn how to respond safely.</p>
+            <div class="videos-card">
+                <div class="v-card">
+                    <div class="v-card1">
+                        <span class="span">
+                            <a href="https://youtu.be/-bbFWUvmYck?si=kdWYFSAQSUibNpBm">
+                                <img class="image" src="play-button.svg" width="45px" height="45px">
+                            </a>
+                        </span>
+                    </div>
+                    <h1>Earthquake Safety</h1>
+                    <p>Know what to do before, during and after an earthquake.</p>
+                </div>
+                <div class="v-card">
+                    <div class="v-card2">
+                        <span class="span">
+                            <a href="https://youtu.be/xpg2WeDh32Y?si=KxarNipAfpxOpZcS">
+                                <img class="image" src="play-button.svg" width="45px" height="45px">
+                            </a>
+                        </span>
+                    </div>
+                    <h1>Cyclone Safety</h1>
+                    <p>Understand warnings, evacuation and safe shelter.</p>
+                </div>
+                <div class="v-card">
+                    <div class="v-card3">
+                        <span class="span">
+                        <a href="https://youtu.be/43M5mZuzHF8?si=sRi7f55vrDkVUGZV">
+                            <img class="image" src="play-button.svg" width="45px" height="45px">
+                        </a>
+                    </span>
+                    </div>
+                    <h1>Flood Safety</h1>
+                    <p>Learn how to prepare for heavy rain and flooding.</p>
+                </div>
+            </div>
+            
+            
+        </main>
+
+        <main class="emergency-kit">
+            <div class="kit-card1">
+                <h5>PACK IT BEFORE YOU NEED IT</h5>
+                <h1>Build Your Emergency Kit</h1>
+                <p class="para">Keep essential supplies together in a waterproof bag that is easy to carry. Check the kit regularly and replace expired items.</p>
+                <button class="btn">View Emergency Helplines →</button>
+            </div>
+            <div class="kit-card2">
+                <div class="kit-container">
+                    <!-- <img class="image" width="20" height="25" src="https://res.cloudinary.com/qspderkw/image/upload/f_auto,q_auto/water_drop"/> -->
+                    <div class="kitCard odd">
+                        <h4>Water & Food</h4>
+                        <p>Drinking water, ready-to-eat food and a can opener.</p>
+                    </div>
+                </div>
+                <div class="kit-container">
+                    <!-- <img class="image" width="20" height="20" src="https://res.cloudinary.com/qspderkw/image/upload/f_auto,q_auto/flashlight"/> -->
+                    <div class="kitCard even">
+                        <h4>Light & Power</h4>
+                        <p>Torch, extra batteries, power bank and a whistle.</p>
+                    </div>
+                </div>
+                <div class="kit-container">
+                    <!-- <img class="image" width="20" height="20" src="https://res.cloudinary.com/qspderkw/image/upload/f_auto,q_auto/clothes"/> -->
+                    <div class="kitCard odd">
+                        <h4>Clothing & Essentials</h4>
+                        <p>Extra clothes, sturdy footwear, masks and a light blanket.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="kit-card3">
+                <div class="kit-container">
+                    <!-- <img class="image" width="20" height="20" src="https://res.cloudinary.com/qspderkw/image/upload/f_auto,q_auto/first_aid"/> -->
+                    <div class="kitCard even">
+                        <h4>First Aid</h4>
+                        <p>First-aid kit, personal medicines and basic<br> hygiene supplies.</p>
+                    </div>
+                </div>
+                <div class="kit-container">
+                    <!-- <img class="image" width="20" height="20" src="https://res.cloudinary.com/qspderkw/image/upload/f_auto,q_auto/documents"/> -->
+                    <div class="kitCard odd imp">
+                        <h4>Important Documents</h4>
+                        <p>Copies of ID, insurance details, <br>emergency contacts in waterproof pouch.</p>
+                    </div>
+                </div>
+                <div class="kit-container">
+                    <!-- <img class="image" width="20" height="20" src="https://res.cloudinary.com/qspderkw/image/upload/f_auto,q_auto/radio"/> -->
+                    <div class="kitCard even">
+                        <h4>Information</h4>
+                        <p>Battery-powered radio and a written list of<br> useful phone numbers.</p>
+                    </div>
+                </div>
+            </div>
+         </main>
+         <section class="safety-section" id="safety">
+    <div class="safety-container">
+
+        <div class="safety-heading">
+            <p class="safety-eyebrow">BE INFORMED • BE PREPARED</p>
+            <h2>Safety Tips</h2>
+            <p>Simple steps can save lives. Follow these tips for different disasters.</p>
+        </div>
+
+        <div class="safety-grid">
+
+            <!-- Earthquake -->
+            <article class="safety-card" id="earthquake-tips">
+                <img src="https://images.unsplash.com/photo-1621077742331-2df96a07cca7?q=80&w=1485&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                     alt="Earthquake safety">
+
+                <h3 class="orange-label">Earthquake</h3>
+
+                <div class="tip-group do-group">
+                    <h4>✓ Do's</h4>
+                    <ul>
+                        <li>Drop, Cover and Hold On under a sturdy table.</li>
+                        <li>Protect your head and neck.</li>
+                        <li>Use stairs after shaking stops if the building is damaged.</li>
+                    </ul>
+                </div>
+
+                <div class="tip-group dont-group">
+                    <h4>✕ Don'ts</h4>
+                    <ul>
+                        <li>Do not stand near windows or heavy objects.</li>
+                        <li>Do not use lifts during or after shaking.</li>
+                        <li>Do not rush outside while objects are falling.</li>
+                    </ul>
+                </div>
+
+                <a href="https://seismo.gov.in/dos-and-donts" target="_blank">Learn More →</a>
+            </article>
+
+            <!-- Flood -->
+            <article class="safety-card" id="flood-tips">
+                <img src="https://images.indianexpress.com/2020/08/mumbai-ndrf-rescue-1200.jpg?w=1200"
+                     alt="Flood safety">
+
+                <h3 class="blue-label">Flood</h3>
+
+                <div class="tip-group do-group">
+                    <h4>✓ Do's</h4>
+                    <ul>
+                        <li>Move to higher ground when flooding is expected.</li>
+                        <li>Switch off electricity if it is safe to do so.</li>
+                        <li>Keep drinking water, medicines and an emergency kit ready.</li>
+                    </ul>
+                </div>
+
+                <div class="tip-group dont-group">
+                    <h4>✕ Don'ts</h4>
+                    <ul>
+                        <li>Do not walk, swim or drive through floodwater.</li>
+                        <li>Do not touch electrical equipment while standing in water.</li>
+                        <li>Do not ignore evacuation instructions.</li>
+                    </ul>
+                </div>
+
+                <a href="https://www.ndma.gov.in/en/floods-dos-donts" target="_blank">Learn More →</a>
+            </article>
+
+            <!-- Cyclone -->
+            <article class="safety-card" id="cyclone-tips">
+                <img src="https://images.unsplash.com/photo-1776739835684-4078f7419f74?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                     alt="Cyclone safety">
+
+                <h3 class="orange-label">Cyclone</h3>
+
+                <div class="tip-group do-group">
+                    <h4>✓ Do's</h4>
+                    <ul>
+                        <li>Follow official weather updates and warnings.</li>
+                        <li>Keep doors and windows secured.</li>
+                        <li>Move to a designated shelter when advised.</li>
+                    </ul>
+                </div>
+
+                <div class="tip-group dont-group">
+                    <h4>✕ Don'ts</h4>
+                    <ul>
+                        <li>Do not go outdoors during strong winds.</li>
+                        <li>Do not stand near trees, poles or damaged structures.</li>
+                        <li>Do not spread or believe unverified warnings.</li>
+                    </ul>
+                </div>
+
+                <a href="https://www.ndma.gov.in/index.php/node/118" target="_blank">Learn More →</a>
+            </article>
+
+            <!-- Fire -->
+            <article class="safety-card" id="fire-tips">
+                <img src="https://images.unsplash.com/photo-1511027643875-5cbb0439c8f1?q=80&w=1931&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                     alt="Fire safety">
+
+                <h3 class="blue-label">Fire</h3>
+
+                <div class="tip-group do-group">
+                    <h4>✓ Do's</h4>
+                    <ul>
+                        <li>Raise the alarm and leave the building immediately.</li>
+                        <li>Stay low under smoke while escaping.</li>
+                        <li>Call emergency services from a safe location.</li>
+                    </ul>
+                </div>
+
+                <div class="tip-group dont-group">
+                    <h4>✕ Don'ts</h4>
+                    <ul>
+                        <li>Do not use lifts during a fire.</li>
+                        <li>Do not go back inside for belongings.</li>
+                        <li>Do not fight a large or spreading fire yourself.</li>
+                    </ul>
+                </div>
+
+                <a href="https://dfs.delhi.gov.in/dfs/do-and-do-not" target="_blank">Learn More →</a>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- OUR ACTIVITY SECTION -->
+
+<section class="container section-space" id="activity">
+
+    <div class="section-heading">
+        <p class="eyebrow">WORKING TOGETHER</p>
+        <h2>Our Activity</h2>
+        <p>Building a disaster-resilient community.</p>
+    </div>
+
+    <div class="activity-grid">
+
+        <article class="activity-card">
+            <img src="https://images.unsplash.com/photo-1778864875016-cbfb0b793059?q=80&w=1931&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 alt="Community awareness activity">
+            <h3>Awareness Programs</h3>
+        </article>
+
+        <article class="activity-card">
+            <img src="https://plus.unsplash.com/premium_photo-1661395122079-52e137916774?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 alt="First aid training">
+            <h3>Mock Drills & First Aid</h3>
+        </article>
+
+        <article class="activity-card">
+            <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=900&q=80"
+                 alt="Relief supplies and volunteers">
+            <h3>Relief Support</h3>
+        </article>
+
+        <article class="activity-card">
+            <img src="https://plus.unsplash.com/premium_photo-1733317223968-9bb3a925b245?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 alt="Community gathering">
+            <h3>Community Outreach</h3>
+        </article>
+
+    </div>
+</section>
+
+<!-- DISASTER PREPAREDNESS SECTION -->
+<section class="preparedness-section section-space" id="preparedness">
+    <div class="container">
+
+        <div class="section-heading">
+            <p class="eyebrow">PLAN AHEAD • ACT WISELY</p>
+            <h2>Disaster Preparedness</h2>
+            <p>Simple actions before, during and after a disaster can protect you and your family.</p>
+        </div>
+
+        <div class="preparedness-grid">
+
+            <article class="preparedness-card prep-highlight">
+                <div class="prep-number">01</div>
+                <div class="prep-icon">⌂</div>
+                <h3>Before a Disaster</h3>
+                <ul>
+                    <li>Know the hazards in your area.</li>
+                    <li>Prepare an emergency plan with your family.</li>
+                    <li>Keep emergency contacts and important documents safe.</li>
+                    <li>Store drinking water, food and first-aid supplies.</li>
+                </ul>
+            </article>
+
+            <article class="preparedness-card prep-highlight">
+                <div class="prep-number">02</div>
+                <div class="prep-icon">⚠</div>
+                <h3>During a Disaster</h3>
+                <ul>
+                    <li>Stay calm and follow official instructions.</li>
+                    <li>Move to a safe place when advised.</li>
+                    <li>Help children, older people and persons with disabilities.</li>
+                    <li>Avoid rumours and share verified information only.</li>
+                </ul>
+            </article>
+
+            <article class="preparedness-card prep-highlight">
+                <div class="prep-number">03</div>
+                <div class="prep-icon">✓</div>
+                <h3>After a Disaster</h3>
+                <ul>
+                    <li>Check yourself and others for injuries.</li>
+                    <li>Stay away from damaged buildings and fallen wires.</li>
+                    <li>Drink safe water and follow health advisories.</li>
+                    <li>Return home only when authorities say it is safe.</li>
+                </ul>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- EMERGENCY HELPLINES SECTION -->
+<section class="helplines-section section-space" id="helplines">
+    <div class="container">
+
+        <div class="section-heading">
+            <p class="eyebrow">HELP IS ONE CALL AWAY</p>
+            <h2>Important Emergency Helplines</h2>
+            <p>Save useful emergency numbers on your phone and keep a written copy at home.</p>
+        </div>
+
+        <div class="helpline-grid">
+
+            <article class="helpline-card helpline-main">
+                <span class="helpline-symbol">☎</span>
+                <p>Unified Emergency Number</p>
+                <h3>112</h3>
+                <a href="tel:112">Call 112</a>
+            </article>
+
+            <article class="helpline-card">
+                <span class="helpline-symbol">🚑</span>
+                <h3>Ambulance</h3>
+                <strong>108</strong>
+                <p>Medical emergency assistance (availability may vary by state).</p>
+            </article>
+
+            <article class="helpline-card">
+                <span class="helpline-symbol">🚒</span>
+                <h3>Fire & Rescue</h3>
+                <strong>101</strong>
+                <p>Fire-related emergencies and rescue assistance.</p>
+            </article>
+
+            <article class="helpline-card">
+                <span class="helpline-symbol">👮</span>
+                <h3>Police</h3>
+                <strong>100</strong>
+                <p>Police assistance. You can also dial 112.</p>
+            </article>
+
+        </div>
+
+        <p class="helpline-note">
+            Emergency numbers and services can vary by location.
+            In an emergency in India, dial <strong>112</strong>
+            for the unified emergency response service.
+        </p>
+
+    </div>
+</section>
+
+<!-- QUICK REMINDERS SECTION -->
+
+<section class="reminder-section section-space">
+    <div class="container reminder-inner">
+
+        <div class="reminder-copy">
+            <p class="eyebrow">A SMALL REMINDER</p>
+
+            <h2>Preparedness starts with you.</h2>
+
+            <p>
+                Discuss an evacuation route with your family,
+                choose a meeting point and practise your
+                emergency plan.
+            </p>
+        </div>
+
+        <a class="button button-orange" href="#safety">
+            Review Safety Tips <span>→</span>
+        </a>
+
+    </div>
+</section>
+</body>
 </html>
